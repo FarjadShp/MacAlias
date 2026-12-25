@@ -75,6 +75,7 @@ makensis installer.nsi   # optional, needs NSIS; copy the exe next to the script
 ## Credits
 
 Created by **FarjadShp (Ali)** and **Claude**.
+The code was written with the help of Claude (Anthropic).
 
 ## License
 

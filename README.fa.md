@@ -78,6 +78,7 @@ cargo build --release
 ## سازندگان
 
 ساخته‌شده توسط **FarjadShp (Ali)** و **Claude**.
+این کد با کمک Claude (محصول شرکت Anthropic) نوشته شده است.
 
 ## مجوز
 
